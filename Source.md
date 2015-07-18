@@ -2,9 +2,9 @@
 
 We usually work in two branches:
   * New Features:  
-https://github.com/GoldenGnu/jeveassets/trunk/jeveassets/branches/feature-branch
+https://github.com/GoldenGnu/jeveassets/branches/feature-branch
   * Bug Fixes:  
-https://github.com/GoldenGnu/jeveassets/trunk/jeveassets/trunk/
+https://github.com/GoldenGnu/jeveassets/trunk/
 
 Bug fixes are committed to both branches.  
 Experimental features get their own branch.  
