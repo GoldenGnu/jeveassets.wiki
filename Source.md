@@ -10,6 +10,10 @@ Bug fixes are committed to both branches.
 Experimental features get their own branch.  
 The feature branch is merged back into trunk after release.  
 
+# Git Clone #
+
+https://github.com/GoldenGnu/jeveassets.git
+
 # Compile #
 
 We compile with the latest version of Oracle Java SE 6.
