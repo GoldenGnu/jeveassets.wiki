@@ -16,7 +16,7 @@ https://github.com/GoldenGnu/jeveassets.git
 
 # Compile #
 
-We compile with the latest version of Oracle Java SE 6.
+We compile with the latest version of Oracle Java SE 8.
 
 ## Netbeans ##
 
