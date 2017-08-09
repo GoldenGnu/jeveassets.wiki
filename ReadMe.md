@@ -173,7 +173,7 @@ Please send an email to niklaskr@gmail.com and include the following:
 
 # Asking for help
 If nothing of the above solve your problem.  
- 1. Make a post in the <a href='https://forums.eveonline.com/default.aspx?g=posts&t=6419'>forum thread</a>
+ 1. Make a post in the <a href='https://forums.eveonline.com/t/jeveassets-4-1-2-2017-06-07/13255'>forum thread</a>
  1. Please include the following information: Operation System and Java version (if you know)
 
 I'll do my best to help you.
