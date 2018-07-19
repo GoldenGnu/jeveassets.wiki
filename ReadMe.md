@@ -6,9 +6,7 @@
 * <a href='#settings-location'>Settings location</a>
 * <a href='#jeveassets-will-not-run'>jEveAssets will not run</a>
 * <a href='#file-lock'>File Lock</a>
-* <a href='#character-api-key'>Character API Key</a>
-* <a href='#corporation-api-key'>Corporation API Key</a>
-* <a href='#api-key-troubleshooting'>API Key Troubleshooting</a>
+* <a href="#add-charactercorporation">Add Character/Corporation</a>
 * <a href='#bugs'>Bugs</a>
 * <a href='#asking-for-help'>Asking for help</a>
 
@@ -84,47 +82,23 @@ This prevent jEveAssets from accessing the file.
  1. Close all instances of jEveAssets (You can restart your computer to be 100% sure all instances of jEveAssets is closed)  
  1. Run a single instance of jEveAssets (This will delete all existing file locks)  
 
-# Character API Key
+# Add Character/Corporation
 **Note:** step 1 and 2 can be skipped if you run jEveAssets for the first time.  
  1. Go to `Options` > `Accounts...`
  1. Click `Add`
- 1. Click on the `New API Key` link
- 1. Enter a name for the API Key
- 1. Click `Submit` on the webpage
- 1. Copy and Paste the Key ID and Verification Code in to jEveAssets
- 1. Click `Next` and wait...
+ 1. Click `ESI`
+ 1. **For Corporation**: Click the `Character` button and select `Corporation`
+ 1. (Optional) Click `Scopes` and select the scopes you want to use<br />
+**Note:** jEveAssets will have limited functionality, if you do not select all scopes.
+ 1. Click `Authorize`
+ 1. Web page should open on your browser
+ 1. Click `Authorize` on the webpage
+ 1. Return to jEveAssets and wait for the import process to finish
   * If you get an error see: <a href='#api-key-troubleshooting'>API Key Troubleshooting</a>
  1. Click `OK`
 
-To have full use of jEveAssets you need:
- * `WalletTransactions`
- * `WalletJournal`
- * `MarketOrders`
- * `AccountBalance`
- * `Locations`
- * `Contracts`
- * `AssetList`
- * `IndustryJobs`  
 
-It will work with just the just one of the above. but, with limited functionality.
 
-# Corporation API Key
-You need to create a Customizable API key for the corporation  
- 1. Go to <a href='http://community.eveonline.com/support/api-key/update'>http://community.eveonline.com/support/api-key/update</a>
- 1. Select a Character that is CEO (Will have "Corp" after the name)
- 1. in `Type` select `Corporation`
- 1. Now select:
-  * `WalletTransactions`
-  * `WalletJournal`
-  * `MarketOrders`
-  * `AccountBalance`
-  * `Locations`
-  * `Contracts`
-  * `AssetList`
-  * `IndustryJobs`  
- 1. Create the API Key by pressing `Submit`
- 1. Enter the API Key in jEveAssets (Just like a Character API Key)
- 1. Update everything in jEveAssets, to get the corporation stuff
 
 # API Key Troubleshooting
 Solutions to common errors while importing API Keys
