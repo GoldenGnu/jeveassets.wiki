@@ -84,18 +84,17 @@ This prevent jEveAssets from accessing the file.
 
 # Add Character/Corporation
 **Note:** step 1 and 2 can be skipped if you run jEveAssets for the first time.  
- 1. Go to `Options` > `Accounts...`
- 1. Click `Add`
- 1. Click `ESI`
- 1. **For Corporation**: Click the `Character` button and select `Corporation`
- 1. (Optional) Click `Scopes` and select the scopes you want to use<br />
-**Note:** jEveAssets will have limited functionality, if you do not select all scopes.
- 1. Click `Authorize`
- 1. Web page should open on your browser
- 1. Click `Authorize` on the webpage
- 1. Return to jEveAssets and wait for the import process to finish
-  * If you get an error see: <a href='#api-key-troubleshooting'>API Key Troubleshooting</a>
- 1. Click `OK`
+1. Go to `Options` > `Accounts...`
+1. Click `Add`
+1. Click `ESI`
+1. **(Corporation)** Click the `Character` button and select `Corporation`
+1. **(Optional)** Click `Scopes` and select the scopes you want to use<br />Note: jEveAssets will have limited functionality if you do not select all scopes.
+1. Click `Authorize`
+1. The Eve SSO web page should open on your browser
+1. Click `Authorize` on the web page
+1. Return to jEveAssets and wait for the import process to finish
+   * If you get an error see: <a href='#api-key-troubleshooting'>API Key Troubleshooting</a>
+1. Click `OK`
 
 
 
