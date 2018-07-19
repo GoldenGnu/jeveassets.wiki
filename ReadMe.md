@@ -14,8 +14,8 @@
 
 # Requirements
 
-* Java Runtime Environment (Get it free at: <a href='http://java.com/'>java.com</a>)<br>
-* An active Eve-Online account (to have any use of the program)<br>
+* [Java Runtime Environment](http://java.com/)<br>
+* An [Eve-Online](https://www.eveonline.com/) account<br>
 
   
 
@@ -23,7 +23,7 @@
 
 ###  Windows
 
-Double click on jeveassets.jar<br>
+Double click on `jeveassets.jar`
 
 ### Linux
 
