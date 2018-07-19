@@ -55,7 +55,7 @@ Replace <b>USERNAME</b> with your username
 
 ### Windows
 **XP:** C:\Documents and Settings\\**USERNAME**\\.jeveassets\  
-**Vista**: C:\Users\\**USERNAME**\\.jeveassets\  
+**Vista and later**: C:\Users\\**USERNAME**\\.jeveassets\  
 
 ### Linux
 /home/**USERNAME**/.jeveassets/  
