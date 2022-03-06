@@ -1,1 +1,1 @@
-The user wiki have been moved to [jEveAssets Wiki](https://jeveassets.nikr.net/)
+The user wiki have been moved to the [jEveAssets Wiki](https://jeveassets.nikr.net/)
