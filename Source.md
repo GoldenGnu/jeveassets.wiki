@@ -1,1 +1,1 @@
-Moved to: [CONTRIBUTING.md](https://github.com/GoldenGnu/jeveassets/blob/master/CONTRIBUTING.md)
+The developer FAQ have been moved to: [CONTRIBUTING.md](https://github.com/GoldenGnu/jeveassets/blob/master/CONTRIBUTING.md)
